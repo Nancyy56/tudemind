@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Database files
+video_db/
+*.sqlite3
+*.db
+
+# Airflow
+airflow/logs/
+airflow/*.db
+airflow/*.pid
+airflow/*.err
+airflow/*.log
+airflow/airflow.cfg
+airflow/simple_auth_manager_passwords.json.generated
+airflow/webserver_config.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Test and debug files
+test_*.py
+debug_*.py
+hello.py
+
+# Misc
+*.log
+.env
