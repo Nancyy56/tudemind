@@ -10,7 +10,9 @@ ENV/
 env/
 
 # Database files
-video_db/
+# Track the video_db directory but ignore its contents except placeholder
+video_db/*
+!video_db/.gitkeep
 *.sqlite3
 *.db
 
